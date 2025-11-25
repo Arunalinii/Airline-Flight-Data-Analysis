@@ -1,0 +1,21 @@
+Exploratory Data Analysis Questions
+
+# Q1 What are the airlines in the dataset accompanied by their frequencies?
+
+# Q2 Show all the Airlines with their frequencies in an horizontal graph and with title, X-labels and Y-labels
+
+# Q3 Show Bar graphs representing the Departure time & arrival time
+
+# Q4 Show Bar graph representing the Source city and Destination city in ascending order
+
+# Q5 Does price Varies with Airlines?
+
+# Q6 Does the ticket price change based on the departure time and arrival time?
+
+# Q7 How the price changes with change in Source and Destination?
+
+# Q8 How is the price affected when tickets are bought in just 1 or 2 days before departure?
+
+# Q9 How does the ticket price vary between Economy and Business class?
+
+# Q10 What will be the average price of Vistara airline for a flight from Delhi to Hyderabad in Business class?
